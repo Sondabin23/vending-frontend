@@ -1,16 +1,27 @@
-# React + Vite
+# JWD 스마트 자판기 · 프런트엔드
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> 사용자가 자판기 상품을 고르고 결제를 진행하는 웹 화면입니다.
 
-Currently, two official plugins are available:
+[백엔드 저장소](https://github.com/Sondabin23/vending-backend) · [전체 프로젝트](https://github.com/Sondabin23)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 주요 기능
 
-## React Compiler
+- 상품 목록과 재고 조회
+- 재고가 있는 상품 선택
+- 카카오페이·토스페이·카드 결제 화면
+- 결제 완료 화면과 실패 시 상품 목록 복귀
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 기술 스택
 
-## Expanding the ESLint configuration
+React · Vite · JavaScript · Toss Payments SDK
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 로컬 실행
+
+```bash
+npm ci
+npm run dev
+```
+
+개발 서버가 출력하는 주소를 엽니다. API 기본 주소는 [src/App.jsx](./src/App.jsx)의 `BACKEND_URL`에 설정돼 있습니다. 로컬 백엔드에 연결하려면 해당 값을 로컬 서버 주소로 바꿉니다.
+
+배포용 파일은 `npm run build`로 생성합니다.
